@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A406 Simulator</title>
+    <style>
+        body { margin: 0; overflow: hidden; background: #050510; }
+    </style>
+   
+</head>
+<body>
+    
+    <script type="module" src="./game.js"></script>
+
+    <body>
+        <!-- Live MPH Speedometer -->
+        <div id="hud" style="position: fixed; top: 20px; left: 20px; color: #fff; font-family: monospace; font-size: 28px; font-weight: bold; text-shadow: 0 2px 8px #000; z-index: 10;">
+            <span id="mph">0</span> <span style="font-size: 16px; color: #aaa;">MPH</span>
+        </div>
+
+        <!-- Top Right: Score & Near-Miss Multiplier -->
+        <div style="position: fixed; top: 20px; right: 20px; text-align: right; color: #fff; font-family: monospace; text-shadow: 0 2px 8px #000; z-index: 10;">
+        <div style="font-size: 26px; font-weight: bold;"><span id="score">0</span> <span style="font-size: 14px; color: #aaa;">PTS</span></div>
+        <div id="multi" style="font-size: 20px; color: #00ff88; font-weight: bold;">1x MULTIPLIER</div>
+        </div>
+
+        <!-- Center Popup for Near Misses & Crashes -->
+        <div id="popup" style="position: fixed; top: 28%; left: 50%; transform: translate(-50%, -50%); font-family: monospace; font-size: 28px; font-weight: 900; color: #00ff88; text-shadow: 0 0 15px rgba(0,255,136,0.8); opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 10;">
+        CLOSE SWIM! +500
+        </div>
+    
+        <!-- Mobile Touch Controls (Also clickable with your mouse) -->
+        <div style="position: fixed; bottom: 25px; left: 25px; display: flex; gap: 15px; z-index: 10;">
+            <button id="btnLeft" style="width: 70px; height: 70px; font-size: 28px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,0.5); color: white; touch-action: none;">◀</button>
+            <button id="btnRight" style="width: 70px; height: 70px; font-size: 28px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,0.5); color: white; touch-action: none;">▶</button>
+        </div>
+    
+        <div style="position: fixed; bottom: 25px; right: 25px; display: flex; gap: 15px; z-index: 10;">
+            <button id="btnBrake" style="width: 70px; height: 85px; font-size: 16px; font-weight: bold; border-radius: 12px; border: 2px solid #ff4444; background: rgba(255,0,0,0.3); color: white; touch-action: none;">BRAKE</button>
+            <button id="btnGas" style="width: 70px; height: 85px; font-size: 16px; font-weight: bold; border-radius: 12px; border: 2px solid #44ff44; background: rgba(0,255,0,0.3); color: white; touch-action: none;">GAS</button>
+        </div>
+    
+        <script type="module" src="./game.js"></script>
+    </body>
+    
+
+
+
+</body>
+</html>
