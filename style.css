@@ -1,0 +1,17 @@
+body { margin: 0; overflow: hidden; background: #050510; font-family: monospace; user-select: none; }
+
+#mph-box { position: fixed; top: 20px; left: 20px; color: #fff; font-size: 28px; font-weight: bold; text-shadow: 0 2px 8px #000; z-index: 10; }
+#score-box { position: fixed; top: 20px; right: 20px; text-align: right; color: #fff; text-shadow: 0 2px 8px #000; z-index: 10; }
+.pts { font-size: 26px; font-weight: bold; }
+.unit { font-size: 15px; color: #aaa; }
+#multi { font-size: 20px; color: #00ff88; font-weight: bold; }
+
+#popup { position: fixed; top: 28%; left: 50%; transform: translate(-50%, -50%); font-size: 28px; font-weight: 900; color: #00ff88; opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 10; }
+
+.controls-left { position: fixed; bottom: 25px; left: 25px; display: flex; gap: 15px; z-index: 10; }
+.controls-right { position: fixed; bottom: 25px; right: 25px; display: flex; gap: 15px; z-index: 10; }
+
+.steer-btn { width: 70px; height: 70px; font-size: 28px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,0.5); color: #fff; touch-action: none; }
+.pedal-btn { width: 70px; height: 85px; font-size: 16px; font-weight: bold; border-radius: 12px; color: #fff; touch-action: none; }
+.brake { border: 2px solid #ff4444; background: rgba(255,0,0,0.3); }
+.gas { border: 2px solid #44ff44; background: rgba(0,255,0,0.3); }
